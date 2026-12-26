@@ -1,0 +1,30 @@
+.fade-in { animation: fadeIn 0.2s ease-in-out; }
+.slide-up { animation: slideUp 0.3s ease-out; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+::-webkit-scrollbar { height: 6px; width: 6px; }
+::-webkit-scrollbar-track { background: rgba(0,0,0,0.1); border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.25); border-radius: 4px; }
+
+/* Modo fácil: letras e botões maiores na votação e no login */
+.guide-step { flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 9999px; background: #9d4a6b; color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.modo-facil #login-subtitle, .modo-facil #btn-login, .modo-facil #submitBtn, .modo-facil #voting-subtitle,
+.modo-facil #error-msg, .modo-facil #success-card p { font-size: 1.125rem; line-height: 1.6rem; }
+.modo-facil #progress-label, .modo-facil #progress-text { font-size: 1.125rem; }
+.modo-facil #pool-title { font-size: 1.25rem; text-transform: none; letter-spacing: normal; }
+.modo-facil #categories-container h3 { font-size: 1.125rem; }
+.modo-facil #categories-container p { font-size: 1rem; opacity: 1; }
+.modo-facil #modalTitle { font-size: 1.375rem; }
+.modo-facil #modalOptions { max-height: 72vh; }
+.modo-facil #submitBtn:disabled { opacity: 1; background-color: #6b4455 !important; }
+
+/* Arrastar nomes até os níveis */
+.modo-facil button[data-player] { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.drop-overlay { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 0.5rem; padding: 0.75rem; background: #ffa3c4; user-select: none; -webkit-user-select: none; }
+.drop-title { text-align: center; font-size: 1.25rem; font-weight: 700; padding: 0.25rem 0; }
+.drop-row { flex: 1; display: flex; align-items: center; gap: 0.75rem; padding: 0 1rem; border: 3px solid #9d4a6b; border-radius: 0.75rem; background: #fce4ec; font-size: 1.125rem; font-weight: 700; }
+.drop-description { display: block; font-size: 0.9375rem; line-height: 1.25rem; font-weight: 400; }
+@media (max-height: 720px) { .drop-description { display: none; } }
+.drop-disabled { opacity: 0.45; border-style: dashed; }
+.drop-active { background: #9d4a6b; color: #fff; }
+.drag-ghost { position: fixed; z-index: 70; transform: translate(-50%, -140%); pointer-events: none; padding: 0.75rem 1.25rem; border-radius: 0.75rem; background: #1f2937; color: #fff; font-size: 1.25rem; font-weight: 700; box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
